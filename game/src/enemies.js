@@ -45,7 +45,7 @@ export const ENEMIES = {
     ],
   },
   keeper: {
-    name: 'The Hollow Keeper', hp: 130, hue: 45, scale: 1.45, boss: true,
+    name: 'The Hollow Keeper', hp: 130, hue: 45, scale: 1.22, boss: true,
     moves: [
       { type: 'attack', dmg: 14, label: 'Extinguish' },
       { type: 'debuff', weak: 2, label: 'Douse' },
@@ -69,7 +69,7 @@ export const ELITES = [['brute', 'eel'], ['wraith', 'wraith'], ['brute', 'gull',
 
 export function makeEnemy(id, floor, rng) {
   const base = ENEMIES[id];
-  const hp = Math.round(base.hp * (1 + Math.max(0, floor - 1) * 0.07) + rng() * 6);
+  const hp = base.boss ? base.hp : Math.round(base.hp * (1 + Math.max(0, floor - 1) * 0.07) + rng() * 6);
   return {
     id, name: base.name, hue: base.hue, scale: base.scale, boss: !!base.boss,
     hp, maxHp: hp, block: 0, soaked: 0, weak: 0, glow: 0,

@@ -66,7 +66,7 @@ button { font-family: inherit; cursor: pointer; }
 
 /* map */
 .map-screen { text-align: center; padding-top: 18px; }
-.map-board { position: relative; height: 640px; max-width: 860px; margin: 6px auto 0;
+.map-board { position: relative; height: 552px; max-width: 860px; margin: 6px auto 0;
   background: radial-gradient(500px 640px at 50% 0%, rgba(255,205,110,.14), transparent 65%), var(--panel);
   border: 1px solid var(--line); border-radius: 18px; }
 .map-board.small { height: 520px; }
@@ -89,7 +89,7 @@ button { font-family: inherit; cursor: pointer; }
 
 /* combat */
 .combat-screen { padding-top: 8px; }
-.arena { display: flex; justify-content: space-between; align-items: flex-end; padding: 26px 30px 6px; min-height: 372px;
+.arena { display: flex; justify-content: space-between; align-items: flex-end; padding: 26px 30px 6px; min-height: 360px;
   background: radial-gradient(600px 300px at 22% 30%, rgba(255,205,110,.20), transparent 60%),
     linear-gradient(180deg, rgba(16,70,92,.55), rgba(4,20,29,.2) 70%, rgba(10,80,100,.45));
   border: 1px solid var(--line); border-radius: 18px; }
